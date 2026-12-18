@@ -139,4 +139,3 @@ La fecha de corte se mantiene fija para conservar el alcance del estudio. Los re
 **LinkedIn:** https://www.linkedin.com/in/renato-cahuana-silva/  
 **GitHub:** https://github.com/RenatoCS25
 
-*Proyecto de portafolio orientado a análisis de datos, SQL Server y Business Intelligence.*
