@@ -78,9 +78,13 @@ Se desarrolló un dashboard interactivo de dos páginas.
 
 ### Resumen ejecutivo
 
+<img width="1205" height="748" alt="Screenshot 2026-12-17 211442" src="https://github.com/user-attachments/assets/8b5389d5-bac0-4d1f-9169-bf0c1856436a" />
+
 Presenta indicadores generales, evolución mensual de la morosidad, recaudación esperada frente a cobrada y deuda pendiente por mes.
 
 ### Gestión de cobranza
+
+<img width="1209" height="748" alt="Screenshot 2026-12-17 211500" src="https://github.com/user-attachments/assets/aa422bf5-9904-4336-a4ae-0ef1eff55592" />
 
 Incluye concentración de deuda en las diez familias principales, resultados de las gestiones por canal, pensiones sin seguimiento y prioridades de cobranza para Tesorería.
 
